@@ -1,0 +1,21 @@
+TransactionID,TimeOfDay,Items
+T1,Morning,Notebook|Pen|Highlighter
+T2,Morning,Notebook|Pen
+T3,Afternoon,Coffee|Sandwich
+T4,Evening,Coffee|Cookies
+T5,Night,Energy Drink|Chips
+T6,Afternoon,Notebook|Pen|Coffee
+T7,Evening,Pen|Notebook|Cookies
+T8,Night,Energy Drink|Chocolate
+T9,Morning,Notebook|Highlighter
+T10,Afternoon,Coffee|Sandwich|Cookies
+T11,Evening,Notebook|Pen|Coffee
+T12,Night,Energy Drink|Chips|Chocolate
+T13,Morning,Notebook|Pen|Stapler
+T14,Afternoon,Coffee|Sandwich|Juice
+T15,Evening,Cookies|Coffee|Juice
+T16,Night,Energy Drink|Chips
+T17,Morning,Notebook|Pen|Highlighter
+T18,Afternoon,Sandwich|Coffee
+T19,Evening,Cookies|Coffee
+T20,Night,Energy Drink|Chocolate
